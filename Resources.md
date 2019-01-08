@@ -1,0 +1,1 @@
+https://www.earthdatascience.org/workshops/setup-earth-analytics-python/
